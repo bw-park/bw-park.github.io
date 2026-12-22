@@ -605,6 +605,13 @@ footer.sticky-bottom {
     text-align: right;
   }
 
+  // Leave room for the year next to the first entry while previews sit on the left.
+  @media (min-width: 576px) {
+    h2.year + ol.bibliography > li:first-child .publication-info {
+      margin-right: 5.5rem;
+    }
+  }
+
   ol.bibliography {
     list-style: none;
     padding: 0;
@@ -643,10 +650,6 @@ footer.sticky-bottom {
         }
       }
       
-      .venue-honor {
-        white-space: nowrap;
-      }
-
       .honor {
         display: inline-block;
         margin-left: 0.45rem;
